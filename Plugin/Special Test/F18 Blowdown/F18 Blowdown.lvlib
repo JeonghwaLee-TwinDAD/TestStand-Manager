@@ -4,5 +4,6 @@
 	<Property Name="NI.Lib.SourceVersion" Type="Int">620789760</Property>
 	<Property Name="NI.Lib.Version" Type="Str">1.0.0.0</Property>
 	<Property Name="NI.LV.All.SourceOnly" Type="Bool">true</Property>
+	<Item Name="F18 Blowdown configuration.lvclass" Type="LVClass" URL="../F18 Blowdown configuration/F18 Blowdown configuration.lvclass"/>
 	<Item Name="F18 Blowdown.lvclass" Type="LVClass" URL="../F18 Blowdown.lvclass"/>
 </Library>
